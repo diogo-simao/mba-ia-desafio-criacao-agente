@@ -1,3 +1,7 @@
 .env
 .venv/
 __pycache__/
+
+# Estado da aplicação (bancos SQLite) e caches
+var/
+.pytest_cache/
